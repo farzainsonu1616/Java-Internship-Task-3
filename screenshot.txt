@@ -1,0 +1,12 @@
+This file contains screenshots of the console output generated while
+executing the Control Flow Based Student Result System project.
+
+The screenshots demonstrate:
+- Program execution in IntelliJ IDEA
+- Student mark input and validation
+- Percentage calculation
+- Grade assignment
+- Final result summary
+
+These screenshots are provided as part of Task 3 submission
+for the Java Internship.
